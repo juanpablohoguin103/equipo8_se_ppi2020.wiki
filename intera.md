@@ -1,1 +1,1 @@
-![imagen2](https://drive.google.com/file/d/1-a0Lo0MgyF3VsTDrWMi9v5TapY-ZZEd2/view)
+![imagen2](https://github.com/juanpablohoguin103/equipo8_se_ppi2020/blob/carlos/imagenes/interesados_0001%20(1).png)
