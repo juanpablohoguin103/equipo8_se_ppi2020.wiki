@@ -1,1 +1,2 @@
 ![](https://github.com/juanpablohoguin103/equipo8_se_ppi2020/blob/carlos/imagenes/INTERASADOS_0001.png)
+![](https://github.com/juanpablohoguin103/equipo8_se_ppi2020/blob/carlos/imagenes/interesados%202.png)
