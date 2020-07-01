@@ -1,1 +1,0 @@
-![](https://github.com/juanpablohoguin103/equipo8_se_ppi2020/blob/carlos/imagenes/diagrama%20de%20espinas.png)
