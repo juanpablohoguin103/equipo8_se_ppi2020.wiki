@@ -1,1 +1,1 @@
-![](https://github.com/juanpablohoguin103/equipo8_se_ppi2020/blob/Feature_juan/img/tablero%20de%20visi%C3%B3n.jpg)
+![](https://github.com/juanpablohoguin103/equipo8_se_ppi2020/blob/Feature_juan/img/tablero%20de%20visi%C3%B3n%202.jpg)
