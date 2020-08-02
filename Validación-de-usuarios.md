@@ -1,1 +1,1 @@
-![](https://github.com/Jhosept-Camilo-R-A/git-ppi-Equipo8/blob/master/imagenes%20ppi/validaciones-equipo8_0001.png)
+![](https://github.com/juanpablohoguin103/equipo8_se_ppi2020/blob/Feature_juan/img/validaciones-equipo8%20.corregido_0001%20(1).jpg)
