@@ -1,1 +1,1 @@
-[hhttps://github.com/juanpablohoguin103/equipo8_se_ppi2020/blob/carlos/imagenes/Instrumento_Historias_De_Usuario_0001.png](https://github.com/juanpablohoguin103/equipo8_se_ppi2020/blob/carlos/imagenes/Instrumento_Historias_De_Usuario_0001.png)
+![](https://github.com/juanpablohoguin103/equipo8_se_ppi2020/blob/carlos/imagenes/Instrumento_Historias_De_Usuario_0001.png)
