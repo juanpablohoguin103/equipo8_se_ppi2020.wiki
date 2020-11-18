@@ -1,0 +1,1 @@
+![](https://github.com/juanpablohoguin103/equipo8_se_ppi2020/blob/Feature_pablo/img/validaciones_0001.jpg)
